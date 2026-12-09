@@ -1,0 +1,142 @@
+PROJECT 3: Digital Banking & Loan Risk Analytics Dashboard:
+----------------------------------------------------------------------------------
+
+Domain:
+------------------------------------------------------
+Banking | Financial Services | Digital Banking | Loan & Risk Analytics
+
+Industry:
+----------------------------------------------------------
+Banking & Financial Services (BFSI)
+Organization (Case Study)
+HDFC Bank Ltd. (Case Study)
+
+Project Description:
+---------------------------------------------------------------------
+The Digital Banking & Loan Risk Analytics Dashboard is designed to provide a centralized view of banking operations, customer transactions, loan portfolios, branch performance, and financial risk. The dashboard enables management to monitor customer behavior, evaluate loan performance, identify high-risk customers, and improve operational efficiency through interactive reports and real-time analytics.
+
+Project Objective:
+-----------------------------------------------------------
+To develop an interactive Power BI dashboard that integrates customer, loan, branch, transaction, and digital banking data into a centralized reporting solution, enabling stakeholders to monitor business performance, minimize financial risk, improve customer satisfaction, and support strategic decision-making.
+
+Project Aim:
+-----------------------------------------------------------------
+The aim of this project is to design an enterprise-level Power BI dashboard that provides complete visibility into banking operations, customer activities, loan portfolios, branch performance, and digital banking services. The dashboard helps management identify business opportunities, reduce loan defaults, improve customer engagement, optimize branch performance, and make data-driven decisions using interactive analytics.
+
+Business Problem & Goal:
+---------------------------------------------------------------------
+The bank requires a centralized reporting solution to monitor customer transactions, loan performance, branch operations, and financial risks. The goal of this dashboard is to provide actionable insights that improve loan recovery, reduce non-performing assets (NPA), increase digital banking adoption, enhance customer satisfaction, and support strategic business growth.
+
+PAGE 1 – Executive Dashboard:
+------------------------------------------------------
+Cards:
+-------------------------------
+Total Customers
+Total Loan Amount
+Total Deposits
+Total Revenue
+Net Profit
+
+Visuals:
+----------------------------------------
+Monthly Revenue Trend
+Branch-wise Revenue
+Loan Status Distribution
+Branch Performance by Region
+Revenue by Loan Type
+
+PAGE 2 – Customer Analytics Dashboard:
+--------------------------------------------------------
+
+Cards:
+------------------------------
+Total Customers
+No. Active Customers
+No. Digital Banking Users
+Customer Retention Rate
+
+Visuals:
+-------------------------------------------------
+Customers by Age Group
+Customer Segmentation
+New Customer Growth
+Customers by City
+Customer Details
+Gauge – Customer Satisfaction Score
+
+PAGE 3 – Loan Analytics Dashboard:
+-----------------------------------------------
+
+Cards:
+---------------------------
+Total Loans
+No. Approved Loans
+No. Rejected Loans
+Highest Outstanding Loan Amount
+
+Visuals:
+----------------------------------------------
+Loans by Type
+Monthly Loan Disbursement
+Loan Approval Status
+Loan Amount by Category
+Loan Portfolio Details
+
+Decomposition Tree – Loan Analysis
+
+PAGE 4 – Branch Performance Dashboard:
+------------------------------------------------------------
+
+Cards:
+-------------------------------------
+Total Branches
+Lowest Branch Revenue
+No. New Customers
+Average Transactions
+
+Visuals:
+-------------------------------------------------
+Branch Locations
+Revenue by Branch
+Monthly Branch Performance
+Branch Contribution
+Gauge – Branch Target Achievement
+
+PAGE 5 – Risk & NPA Analytics Dashboard:
+-----------------------------------------------------------
+
+Cards:
+-----------------------------
+Total NPA Amount
+Default Rate
+High-Risk Customers
+Recovery Rate
+
+Visuals:
+--------------------------------------------
+NPA by Loan Type
+Default Trend
+Risk Categories
+Credit Score vs Loan Amount
+
+Key Influencers – Factors Affecting Loan Default
+
+PAGE 6 – Digital Banking & Transaction Dashboard:
+------------------------------------------------------------------------
+Cards:
+------------------------------
+Total Transactions
+highest Digital Transactions
+Lowest UPI Transactions
+Mobile Banking Users
+
+Visuals:
+--------------------------------------------
+Monthly Transaction Trend
+Transactions by Channel
+Payment Method Distribution
+Transaction Volume by Service
+
+Gauge – Digital Banking Adoption Rate
+Smart Narrative
+
